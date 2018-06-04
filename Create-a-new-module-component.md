@@ -16,3 +16,8 @@
   `
   
 3. Setup routing in newly created module.
+
+   File name :` module_name-routing.module.ts`
+ inside newly created module folder
+
+4. Import the route module created above in `module_name.module.ts`
