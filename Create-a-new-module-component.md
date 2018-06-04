@@ -19,4 +19,15 @@
 
    File name :` module_name-routing.module.ts`
  inside newly created module folder and import components of that module
+```
+import { Nodule_NameComponent } from './Module_Name.component';
+
+const routes: Routes = [
+  { path: 'Module_Name', component: Module_NameComponent},
+];
+
+```
 4. Import the route module created above in `module_name.module.ts`
+
+
+**Note** module_name/Module_Name refers to the name of newly created module
