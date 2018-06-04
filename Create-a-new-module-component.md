@@ -7,12 +7,12 @@
  -  import the module
 
 	`
-     import { module_name } from './module_path' `
+     import { module-name } from './module_path' `
      
 -  declare the module in 
 	 
     `
-    @NgModule({  imports: [ module_name ]})
+    @NgModule({  imports: [ module-name ]})
   `
   
 3. Setup routing in newly created module.
@@ -20,14 +20,14 @@
    File name :` module_name-routing.module.ts`
  inside newly created module folder and import components of that module
 ```
-import { Nodule_NameComponent } from './Module_Name.component';
+import { Module-NameComponent } from './Module-Name.component';
 
 const routes: Routes = [
-  { path: 'Module_Name', component: Module_NameComponent},
+  { path: 'Module-Name', component: Module-NameComponent},
 ];
 
 ```
-4. Import the route module created above in `module_name.module.ts`
+4. Import the route module created above in `module-name.module.ts`
 
 5. Import header in newly created module.ts and component.ts
 
