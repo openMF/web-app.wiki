@@ -29,5 +29,11 @@ const routes: Routes = [
 ```
 4. Import the route module created above in `module_name.module.ts`
 
+5. Import header in newly created module.ts and component.ts
+
+ `module.ts` : 
+`import { CoreModule } from '../core/core.module';`
+
+`module_name.html` : `<app-header></app-header>`
 
 **Note** module_name/Module_Name refers to the name of newly created module
