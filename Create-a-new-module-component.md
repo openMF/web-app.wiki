@@ -27,7 +27,7 @@ const routes: Routes = [
 ];
 
 ```
-4. Import the route module created above in `module-name.module.ts`
+4. Import the route module created above in `module-name.module.ts` and in **declarations** array
 
 5. Import header in newly created module.ts and component.ts
 
