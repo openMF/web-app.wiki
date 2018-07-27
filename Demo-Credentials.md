@@ -1,3 +1,0 @@
-**Username:** mifos
-
-**Password:** password
