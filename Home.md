@@ -2,7 +2,7 @@ Welcome to the web-app wiki!
 
 This page has everything to help you get started with Mifos X Web-App development.
 
-Make sure you have read [contributing](https://github.com/openMF/web-app/blob/master/.github/CONTRIBUTING.md) guidelines and follow the best practices before submitting a pull request!
+Make sure you have read the [contributing](https://github.com/openMF/web-app/blob/master/.github/CONTRIBUTING.md) guidelines and follow the best practices before submitting a pull request!
 
 Run `ng lint` to ensure there aren't any lint errors before submitting a pull request.
 
