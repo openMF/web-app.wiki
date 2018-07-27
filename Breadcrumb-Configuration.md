@@ -5,10 +5,10 @@
  2. Breadcrumbs can be configured using the `data` property with the routing configuration.
 
 There are four properties available:
-  - breadcrumb - to add a static string as breadcrumb Eg: 'Home'
-  - routeParamBreadcrumb - to use a parameter from route URL as breadcrumb Eg: ':id'
-  - routeResolveBreadcrumb - to use a value from route resolved data (before navigation) as breadcrumb Eg: 'username'
-  - addBreadcrumbLink - true by default, set `addBreadcrumbLink: false` to prevent adding a link to the breadcrumb
+  - **breadcrumb** - to add a static string as breadcrumb Eg: 'Home'
+  - **routeParamBreadcrumb** - to use a parameter from route URL as breadcrumb Eg: ':id'
+  - **routeResolveBreadcrumb** - to use a value from route resolved data (before navigation) as breadcrumb Eg: 'username'
+  - **addBreadcrumbLink** - true by default, set `addBreadcrumbLink: false` to prevent adding a link to the breadcrumb
 
 ```
 const routes: Routes = [
@@ -26,5 +26,7 @@ const routes: Routes = [
 ```
 
 For reference, please look at:
+
 `self-service/self-service-routing.module.ts`
+
 `accounting/accounting-routing.module.ts`
