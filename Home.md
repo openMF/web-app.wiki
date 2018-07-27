@@ -20,6 +20,7 @@ Run `ng lint` to ensure there aren't any lint errors before submitting a pull re
 
 [Date and Language](https://github.com/openMF/web-app/wiki/Date-and-Language)
 
+[Replicate an existing Community App screen into the new Web App](https://github.com/openMF/web-app/wiki/Replicate-an-existing-Community-App-screen-into-the-new-Web-App)
 
 **Design Guides:**
 
