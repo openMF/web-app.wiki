@@ -24,4 +24,4 @@
 
 `self-service`
 
-For any queries, reach out to our team on [gitter](https://gitter.im/openMF/web-app) or the [mailing-list](https://sourceforge.net/projects/mifos/lists/mifos-developer)
+For any queries, reach out to our team on [gitter](https://gitter.im/openMF/web-app) or the [mailing-list](https://sourceforge.net/projects/mifos/lists/mifos-developer).
