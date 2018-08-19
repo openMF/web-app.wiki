@@ -8,9 +8,9 @@
      
   - declare the module in imports array making sure to mention it above the AppRoutingModule `@NgModule({  imports: [ ModuleName ]})`
 
- 3. Import the CoreModule and declare it in the imports array of the newly created module to ensure that AngularMaterial components and FlexLayout directives can be used within the components:
+ 3. Import the SharedModule and declare it in the imports array of the newly created module to ensure that AngularMaterial components, Angular Font Awesome Icons and FlexLayout directives can be used within the components:
 
 ```
-import { CoreModule } from '../core/core.module';
-@NgModule({  imports: [ CoreModule ]})
+import { CoreModule } from '../shared/shared.module';
+@NgModule({  imports: [ SharedModule ]})
 ```
