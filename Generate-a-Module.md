@@ -11,6 +11,6 @@
  3. Import the SharedModule and declare it in the imports array of the newly created module to ensure that AngularMaterial components, Angular Font Awesome Icons and FlexLayout directives can be used within the components:
 
 ```
-import { CoreModule } from '../shared/shared.module';
+import { SharedModule } from '../shared/shared.module';
 @NgModule({  imports: [ SharedModule ]})
 ```
