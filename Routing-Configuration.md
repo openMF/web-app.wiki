@@ -2,7 +2,12 @@
 
  1. Navigate to the required routing module *module-name-routing.module.ts*:
  
-  - to ensure routing with app shell import `import { Route, extract } from '../core' `
+  - to ensure routing with app shell import 
+```
+import { Route } from '../core/route/route.service';
+
+import { extract } from '../core/i18n/i18n.service';
+```
      
   - import the required components for routing `import { ComponentName } from './component-path.component' `
 
