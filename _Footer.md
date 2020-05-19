@@ -1,5 +1,7 @@
-**Community App Demo:** https://demo.mifos.io/
+**Stable Community App Demo:** https://demo.mifos.io/
+
+**Latest Community App Demo:** https://staging.mifos.io/
 
 **Community App Documentation Manual:** https://mifosforge.jira.com/wiki/spaces/docs/pages/52035622/User+Manual
 
-**Web-App API Documentation:** https://demo.mifos.io/api-docs/apiLive.htm
+**API Documentation:** https://demo.mifos.io/api-docs/apiLive.htm
