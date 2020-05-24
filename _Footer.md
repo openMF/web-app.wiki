@@ -1,6 +1,6 @@
 **Stable Community App Demo:** https://demo.mifos.io/
 
-**Latest Community App Development:** https://staging.mifos.io/
+**Latest Community App Development:** https://dev.mifos.io/
 
 **Latest Community App Staging:** https://staging.mifos.io/
 
